@@ -27,9 +27,9 @@ jobs:
           persist-credentials: false
 
       - name: "Set Up hubhelpr"
-        uses: cdcgov/hubhelpr/actions/setup-hubhelpr@v0.3.0
+        uses: cdcgov/hubhelpr/actions/setup-hubhelpr@v0.4.0
         with:
-          version: "v0.2.0"
+          version: "v0.4.0"
       - name: "Get All Changes"
         id: get_all_changed_files
         uses: step-security/changed-files@v47
@@ -37,7 +37,7 @@ jobs:
           json: true
 
       - name: "Check Authorized Users"
-        uses: cdcgov/hubhelpr/actions/check-authorized-users@v0.3.0
+        uses: cdcgov/hubhelpr/actions/check-authorized-users@v0.4.0
         with:
           changed_files: ${{ steps.get_all_changed_files.outputs.all_modified_files }}
           gh_actor: ${{ github.actor }}
