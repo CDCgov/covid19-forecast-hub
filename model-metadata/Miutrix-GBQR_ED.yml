@@ -1,0 +1,15 @@
+team_name: "Miutrix"
+team_abbr: "Miutrix"
+model_name: "GBQR with ED and national features"
+model_abbr: "GBQR_ED"
+model_version: "1.0"
+model_contributors: [{"name": "Ruoyan Hu", "affiliation": "University of British Columbia", "email": "huruoyan20031116@outlook.com"}]
+website_url: "https://github.com/RYMIU/covid19-forecast-hub"
+license: "CC-BY-4.0"
+designated_model: false
+data_inputs: "Weekly confirmed COVID-19 hospital admissions (NHSN Hospital Respiratory Data, totalconfc19newadm) and the weekly percent of emergency department visits due to COVID-19 (NSSP), both from this hub's target-data/time-series.parquet as released on the forecast Wednesday (newest week = the Saturday before the reference date). Training data from 2022-08-06; no other sources."
+methods: "LightGBM quantile regression pooled over all locations (UMass Flusion GBQR design) with same-week NSSP ED-share change features and national-trend features; widened and shifted on the log scale."
+methods_long: "Gradient-boosted quantile regression (LightGBM, one model per quantile level, 23 levels) following the UMass Flusion GBQR design (reichlab/idmodels). Weekly admissions are converted to rates per 100,000, fourth-root transformed, and centred and scaled per location; the model predicts the change of this transformed rate 1 to 4 weeks after the newest week (horizons 0 to 3), with all weeks of the year used for training. Features: the current level, 2- and 4-week means and local linear and quadratic fits over the last 3 to 6 weeks of the transformed series, and their values 1 and 2 weeks earlier; week of season and weeks from Christmas; log population; horizon; level and trend features of the national (US) series; and same-week NSSP features of the location (1- and 2-week changes and 3- and 5-week slopes of the log ED share, its level relative to the location's mean, and the 2-week change of log ED share minus log admission rate). All locations are fit jointly, so information is shared across locations through pooled training and the national features; spatial correlation is not modelled explicitly. Locations without the newest ED week use the model's missing-value branch. Seven bags, each trained on a random 70% of location-season groups; median over bags, then sorted. Uncertainty comes from the quantile regression itself; on the log(1 + count) scale the quantiles are widened around the median by 10% and shifted up by 0.075 (to offset under-reporting of the newest week). Horizon -1 is the newest reported value. Values are rounded to whole numbers. If the ED model fails, the same GBQR without ED and national features is submitted."
+ensemble_of_models: false
+ensemble_of_hub_models: false
+designated_github_users: ["RYMIU"]
