@@ -5,7 +5,7 @@ This repository is designed to collect forecast data for the COVID-19 Forecast H
    1. weekly new hospitalizations due to COVID-19, and
    2. weekly incident percentage of emergency department visits due to COVID-19 (optional, beginning June 18, 2025).
 
-If you are interested in using these data for additional research or publications, please contact [covidhub@cdc.gov](mailto:covidhub@cdc.gov) for information regarding attribution of the source forecasts.
+If you are interested in using these data for additional research or publications, see [How To Cite](#how-to-cite) for guidance on citing the Hub and its contributing teams, or contact [covidhub@cdc.gov](mailto:covidhub@cdc.gov) for information regarding attribution of the source forecasts.
 
 ## Nowcasts and Forecasts of Confirmed COVID-19 Hospital Admissions
 
@@ -332,6 +332,35 @@ Example of adding a new entry to the existing list of downstream products:
 ```
 
 
+
+## How To Cite
+
+Citing this Hub has two facets: the Hub repository itself and the modeling teams whose forecasts you used. Please cite both, where applicable.
+
+### Citing The Hub
+
+Citation metadata for the Hub is maintained in [`CITATION.cff`](CITATION.cff), which GitHub renders as a `Cite this repository` option in the sidebar of the [repository landing page](https://github.com/CDCgov/rsv-forecast-hub) and will export as APA or BibTeX. Since the Hub is updated weekly and has no tagged releases, please include the date on which you accessed the data:
+
+> Centers for Disease Control and Prevention, Center for Forecasting and Outbreak Analytics, and RSV Forecast Hub contributing teams. *COVID-19 Forecast Hub*. Accessed YYYY-MM-DD. https://github.com/CDCgov/covid19-forecast-hub
+
+To cite a research result produced using the Hub, rather than the Hub itself, please cite the relevant publication.
+
+### Citing Contributing Teams
+
+The forecasts in this Hub are produced by independent modeling teams, and citing the Hub alone does not credit them. Where your work draws on specific models, please credit the teams behind those models. Each model's metadata file in [`model-metadata`](model-metadata) records:
+
+- [`citation`](model-metadata/README.md#citation): citations the team has nominated for the model. This field is optional but where present it is the team's preferred citation and should be used.
+- [`model_contributors`](model-metadata/README.md#model_contributors): the individuals responsible for the model, with affiliations. This field is required of every model, so it is a fallback where `citation` is absent.
+- [`team_funding`](model-metadata/README.md#team_funding): funding sources the team has asked to have acknowledged in resulting publications.
+- [`website_url`](model-metadata/README.md#website_url) and [`repo_url`](model-metadata/README.md#repo_url): the team's own description of the model.
+
+If you would like help identifying or contacting the relevant teams, email [covidhub@cdc.gov](mailto:covidhub@cdc.gov).
+
+### Data License And Reuse
+
+We (the Hub maintainers) are grateful to the teams who produce these forecasts and make them publicly available. Teams release their forecasts under a license of their choosing, recorded in the [`license`](model-metadata/README.md#license) field of their model metadata. Most forecasts in this Hub are released under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/deed.en), which requires attribution to the originating team. A smaller number are released under `CC0-1.0`, which waives attribution. Please consult the license of each model whose data you use and follow its terms.
+
+The Apache 2.0 [license](LICENSE) on this repository covers source code specific to the Hub. It does not cover model code from the contributing teams, which may be available from them under other licenses, nor the forecast data itself, which is governed by the per-model licenses described above.
 
 ## Acknowledgments
 
