@@ -46,9 +46,12 @@ jobs:
         id: validate
         run: hubAdmin::ci_validate_hub_config(diff = "${{ runner.temp }}/diff.md")
         shell: Rscript {0}
+
       - name: "Comment on PR"
         id: comment-diff
-        if: ${{ github.event_name != 'workflow_dispatch' }}
+        if: >-
+          github.event_name != 'workflow_dispatch' &&
+          github.event.pull_request.head.repo.full_name == github.repository
         uses: carpentries/actions/comment-diff@main
         with:
           pr: ${{ env.PR_NUMBER }}
