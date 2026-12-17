@@ -10,7 +10,7 @@ methods: "LightGBM quantile regression pooled over all jurisdictions, flu and CO
 methods_long: "Pooled LightGBM quantile regression: one model is trained on every jurisdiction and on influenza and COVID-19 together, and predicts the log change in weekly admissions at 1 to 4 weeks past the last observed week. Inputs are the per-capita level, recent growth and acceleration, position relative to the recent peak and trough, growth in neighbouring states and nationally, season, holiday weeks and data age. Training data are as-reported (vintage) hospital admissions where archived, reconstructed 2020-21 series, and historical influenza series (ILI+ for 2010-20 and FluSurv-NET). The model is refit every 28 days using only labels public at the time. An online quantile tracker, pooled over locations, then shifts each quantile by horizon using the errors of past forecasts once their outcomes are published. Spatial information enters only through neighbouring-state and national growth. The model was frozen on 2026-11-30."
 ensemble_of_models: false
 ensemble_of_hub_models: false
-website_url: "https://github.com/kbahl19"
+website_url: "https://github.com/kbahl19/KBahl-Nudge"
 designated_targets: ["wk inc covid hosp"]
 model_version: "1.0"
 designated_github_users: ["kbahl19"]
