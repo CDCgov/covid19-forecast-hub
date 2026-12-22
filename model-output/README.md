@@ -272,7 +272,7 @@ Every  Thursday morning, we will generate a CovidHub ensemble hospital admission
 
 ## Policy on late or updated submissions
 
-In order to ensure that forecasting is done in real-time, all forecasts are required to be submitted to this repository by 11 PM ET on Wednesdays each week.
+In order to ensure that forecasting is done in real-time, all forecasts are required to be submitted to this repository by 11 PM ET on Wednesdays each week. This deadline occasionally shifts for federal holidays or a government shutdown; teams are notified by email when it does, and `hub-config/tasks.json` always holds the authoritative submission window.
 
 ### Pre-deadline updates
 Teams may submit updates or corrections until the forecast submission deadline.
