@@ -19,3 +19,5 @@ model_version: '1.0'
 designated_targets:
 - wk inc covid hosp
 - wk inc covid prop ed visits
+designated_github_users:
+- shubham-forum
