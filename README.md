@@ -359,61 +359,17 @@ If you would like help identifying or contacting the relevant teams, email [covi
 ### Citing Target Data Sources
 
 The observed data these forecasts are scored against are not produced by the
-Hub. If your work uses the Hub's target data, please cite the originating CDC
-sources as well.
+Hub. If your work uses the Hub's target data, please also cite the originating
+CDC sources, using the *Suggested Citation* given on each dataset's page:
 
-**Hospital admissions** come from the `totalconfc19newadm` column of the [National
-Healthcare Safety Network](https://www.cdc.gov/nhsn/index.html) (NHSN)
-[Hospital Respiratory Data (HRD)
-dataset](https://www.cdc.gov/nhsn/psc/hospital-respiratory-reporting.html):
-
-> Centers for Disease Control and Prevention, National Healthcare Safety
-> Network. *Weekly Hospital Respiratory Data (HRD) Metrics by Jurisdiction*.
-> Accessed YYYY-MM-DD.
-> https://data.cdc.gov/Public-Health-Surveillance/Weekly-Hospital-Respiratory-Data-HRD-Metrics-by-Ju/ua7e-t2fy/about_data
-
-<details markdown=1>
-
-<summary>BibTeX</summary>
-
-```bibtex
-@misc{nhsn_hrd,
-  author       = {{Centers for Disease Control and Prevention, National Healthcare Safety Network}},
-  title        = {Weekly Hospital Respiratory Data (HRD) Metrics by Jurisdiction},
-  year         = {YYYY},
-  howpublished = {\url{https://data.cdc.gov/Public-Health-Surveillance/Weekly-Hospital-Respiratory-Data-HRD-Metrics-by-Ju/ua7e-t2fy/about_data}},
-  note         = {Accessed YYYY-MM-DD}
-}
-```
-
-</details>
-
-**Emergency department visits** come from the `percent_visits_covid` column of the
-[National Syndromic Surveillance
-Program](https://www.cdc.gov/nssp/index.html) (NSSP) [Emergency Department
-Visit Trajectories
-dataset](https://data.cdc.gov/Public-Health-Surveillance/NSSP-Emergency-Department-Visit-Trajectories-by-St/rdmq-nq56/about_data):
-
-> Centers for Disease Control and Prevention, National Syndromic Surveillance
-> Program. *NSSP Emergency Department Visit Trajectories by State and
-> Sub-State Regions*. Accessed YYYY-MM-DD.
-> https://data.cdc.gov/Public-Health-Surveillance/NSSP-Emergency-Department-Visit-Trajectories-by-St/rdmq-nq56/about_data
-
-<details markdown=1>
-
-<summary>BibTeX</summary>
-
-```bibtex
-@misc{nssp_ed_visits,
-  author       = {{Centers for Disease Control and Prevention, National Syndromic Surveillance Program}},
-  title        = {NSSP Emergency Department Visit Trajectories by State and Sub-State Regions},
-  year         = {YYYY},
-  howpublished = {\url{https://data.cdc.gov/Public-Health-Surveillance/NSSP-Emergency-Department-Visit-Trajectories-by-St/rdmq-nq56/about_data}},
-  note         = {Accessed YYYY-MM-DD}
-}
-```
-
-</details>
+- **Hospital admissions** — the `totalconfc19newadm` column of the [National Healthcare
+  Safety Network](https://www.cdc.gov/nhsn/index.html) (NHSN) [Weekly Hospital
+  Respiratory Data (HRD) Metrics by
+  Jurisdiction](https://data.cdc.gov/Public-Health-Surveillance/Weekly-Hospital-Respiratory-Data-HRD-Metrics-by-Ju/ua7e-t2fy/about_data)
+- **Emergency department visits** — the `percent_visits_covid` column of the [National
+  Syndromic Surveillance Program](https://www.cdc.gov/nssp/index.html) (NSSP)
+  [Emergency Department Visit Trajectories by State and Sub-State
+  Regions](https://data.cdc.gov/Public-Health-Surveillance/NSSP-Emergency-Department-Visit-Trajectories-by-St/rdmq-nq56/about_data)
 
 > [!NOTE]
 >
