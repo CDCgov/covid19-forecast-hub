@@ -339,9 +339,9 @@ Citing this Hub has two facets: the Hub repository itself and the modeling teams
 
 ### Citing The Hub
 
-Citation metadata for the Hub is maintained in [`CITATION.cff`](CITATION.cff), which GitHub renders as a `Cite this repository` option in the sidebar of the [repository landing page](https://github.com/CDCgov/rsv-forecast-hub) and will export as APA or BibTeX. Since the Hub is updated weekly and has no tagged releases, please include the date on which you accessed the data:
+Citation metadata for the Hub is maintained in [`CITATION.cff`](CITATION.cff), which GitHub renders as a `Cite this repository` option in the sidebar of the [repository landing page](https://github.com/CDCgov/covid19-forecast-hub) and will export as APA or BibTeX. Since the Hub is updated weekly and has no tagged releases, please include the date on which you accessed the data:
 
-> Centers for Disease Control and Prevention, Center for Forecasting and Outbreak Analytics, and RSV Forecast Hub contributing teams. *COVID-19 Forecast Hub*. Accessed YYYY-MM-DD. https://github.com/CDCgov/covid19-forecast-hub
+> Centers for Disease Control and Prevention, Center for Forecasting and Outbreak Analytics, and COVID-19 Forecast Hub contributing teams. *COVID-19 Forecast Hub*. Accessed YYYY-MM-DD. https://github.com/CDCgov/covid19-forecast-hub
 
 To cite a research result produced using the Hub, rather than the Hub itself, please cite the relevant publication.
 
@@ -355,6 +355,70 @@ The forecasts in this Hub are produced by independent modeling teams, and citing
 - [`website_url`](model-metadata/README.md#website_url) and [`repo_url`](model-metadata/README.md#repo_url): the team's own description of the model.
 
 If you would like help identifying or contacting the relevant teams, email [covidhub@cdc.gov](mailto:covidhub@cdc.gov).
+
+### Citing Target Data Sources
+
+The observed data these forecasts are scored against are not produced by the
+Hub. If your work uses the Hub's target data, please cite the originating CDC
+sources as well.
+
+**Hospital admissions** come from the `totalconfc19newadm` column of the [National
+Healthcare Safety Network](https://www.cdc.gov/nhsn/index.html) (NHSN)
+[Hospital Respiratory Data (HRD)
+dataset](https://www.cdc.gov/nhsn/psc/hospital-respiratory-reporting.html):
+
+> Centers for Disease Control and Prevention, National Healthcare Safety
+> Network. *Weekly Hospital Respiratory Data (HRD) Metrics by Jurisdiction*.
+> Accessed YYYY-MM-DD.
+> https://data.cdc.gov/Public-Health-Surveillance/Weekly-Hospital-Respiratory-Data-HRD-Metrics-by-Ju/ua7e-t2fy/about_data
+
+<details markdown=1>
+
+<summary>BibTeX</summary>
+
+```bibtex
+@misc{nhsn_hrd,
+  author       = {{Centers for Disease Control and Prevention, National Healthcare Safety Network}},
+  title        = {Weekly Hospital Respiratory Data (HRD) Metrics by Jurisdiction},
+  year         = {YYYY},
+  howpublished = {\url{https://data.cdc.gov/Public-Health-Surveillance/Weekly-Hospital-Respiratory-Data-HRD-Metrics-by-Ju/ua7e-t2fy/about_data}},
+  note         = {Accessed YYYY-MM-DD}
+}
+```
+
+</details>
+
+**Emergency department visits** come from the `percent_visits_covid` column of the
+[National Syndromic Surveillance
+Program](https://www.cdc.gov/nssp/index.html) (NSSP) [Emergency Department
+Visit Trajectories
+dataset](https://data.cdc.gov/Public-Health-Surveillance/NSSP-Emergency-Department-Visit-Trajectories-by-St/rdmq-nq56/about_data):
+
+> Centers for Disease Control and Prevention, National Syndromic Surveillance
+> Program. *NSSP Emergency Department Visit Trajectories by State and
+> Sub-State Regions*. Accessed YYYY-MM-DD.
+> https://data.cdc.gov/Public-Health-Surveillance/NSSP-Emergency-Department-Visit-Trajectories-by-St/rdmq-nq56/about_data
+
+<details markdown=1>
+
+<summary>BibTeX</summary>
+
+```bibtex
+@misc{nssp_ed_visits,
+  author       = {{Centers for Disease Control and Prevention, National Syndromic Surveillance Program}},
+  title        = {NSSP Emergency Department Visit Trajectories by State and Sub-State Regions},
+  year         = {YYYY},
+  howpublished = {\url{https://data.cdc.gov/Public-Health-Surveillance/NSSP-Emergency-Department-Visit-Trajectories-by-St/rdmq-nq56/about_data}},
+  note         = {Accessed YYYY-MM-DD}
+}
+```
+
+</details>
+
+> [!NOTE]
+>
+> Both datasets are revised after initial publication, so record the access date
+and, where it matters, the `as_of` date of the Hub target data you used.
 
 ### Data License And Reuse
 
