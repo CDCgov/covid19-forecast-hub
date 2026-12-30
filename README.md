@@ -339,9 +339,9 @@ Citing this Hub has two facets: the Hub repository itself and the modeling teams
 
 ### Citing The Hub
 
-Citation metadata for the Hub is maintained in [`CITATION.cff`](CITATION.cff), which GitHub renders as a `Cite this repository` option in the sidebar of the [repository landing page](https://github.com/CDCgov/rsv-forecast-hub) and will export as APA or BibTeX. Since the Hub is updated weekly and has no tagged releases, please include the date on which you accessed the data:
+Citation metadata for the Hub is maintained in [`CITATION.cff`](CITATION.cff), which GitHub renders as a `Cite this repository` option in the sidebar of the [repository landing page](https://github.com/CDCgov/covid19-forecast-hub) and will export as APA or BibTeX. Since the Hub is updated weekly and has no tagged releases, please include the date on which you accessed the data:
 
-> Centers for Disease Control and Prevention, Center for Forecasting and Outbreak Analytics, and RSV Forecast Hub contributing teams. *COVID-19 Forecast Hub*. Accessed YYYY-MM-DD. https://github.com/CDCgov/covid19-forecast-hub
+> Centers for Disease Control and Prevention, Center for Forecasting and Outbreak Analytics, and COVID-19 Forecast Hub contributing teams. *COVID-19 Forecast Hub*. Accessed YYYY-MM-DD. https://github.com/CDCgov/covid19-forecast-hub
 
 To cite a research result produced using the Hub, rather than the Hub itself, please cite the relevant publication.
 
@@ -355,6 +355,26 @@ The forecasts in this Hub are produced by independent modeling teams, and citing
 - [`website_url`](model-metadata/README.md#website_url) and [`repo_url`](model-metadata/README.md#repo_url): the team's own description of the model.
 
 If you would like help identifying or contacting the relevant teams, email [covidhub@cdc.gov](mailto:covidhub@cdc.gov).
+
+### Citing Target Data Sources
+
+The observed data these forecasts are scored against are not produced by the
+Hub. If your work uses the Hub's target data, please also cite the originating
+CDC sources, using the *Suggested Citation* given on each dataset's page:
+
+- **Hospital admissions** — the `totalconfc19newadm` column of the [National Healthcare
+  Safety Network](https://www.cdc.gov/nhsn/index.html) (NHSN) [Weekly Hospital
+  Respiratory Data (HRD) Metrics by
+  Jurisdiction](https://data.cdc.gov/Public-Health-Surveillance/Weekly-Hospital-Respiratory-Data-HRD-Metrics-by-Ju/ua7e-t2fy/about_data)
+- **Emergency department visits** — the `percent_visits_covid` column of the [National
+  Syndromic Surveillance Program](https://www.cdc.gov/nssp/index.html) (NSSP)
+  [Emergency Department Visit Trajectories by State and Sub-State
+  Regions](https://data.cdc.gov/Public-Health-Surveillance/NSSP-Emergency-Department-Visit-Trajectories-by-St/rdmq-nq56/about_data)
+
+> [!NOTE]
+>
+> Both datasets are revised after initial publication, so record the access date
+and, where it matters, the `as_of` date of the Hub target data you used.
 
 ### Data License And Reuse
 
